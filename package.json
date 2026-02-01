@@ -1,0 +1,31 @@
+{
+  "name": "svgr-preact-test",
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=20.19.3"
+  },
+  "author": "jet (ジェット)",
+  "license": "MIT",
+  "homepage": "https://github.com/jet2jet/svgr-preact-test",
+  "keywords": [],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jet2jet/svgr-preact-test.git"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/jet2jet"
+  },
+  "scripts": {
+    "build": "webpack --config webpack.config.mjs"
+  },
+  "devDependencies": {
+    "@svgr/core": "^8.1.0",
+    "@svgr/webpack": "^8.1.0",
+    "webpack": "^5.104.1",
+    "webpack-cli": "^6.0.1"
+  },
+  "dependencies": {
+    "preact": "^10.28.3"
+  }
+}
